@@ -13,8 +13,9 @@ rev = "493143c"
 
 [[require]]
 name = "SpectralPositivity"
-# Port of 073f4af at v4.34.1 (branch pin-v4.34.1); local sibling until publication.
-path = "../spectral-positivity"
+# Port of 073f4af at v4.34.1: or4nge19/spectral-positivity, branch lgt-portable.
+git = "https://github.com/or4nge19/spectral-positivity.git"
+rev = "f820dfc6eb09832ef190426df3c211c719991877"
 
 [[require]]
 name = "mathlib"
