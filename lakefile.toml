@@ -13,13 +13,13 @@ rev = "493143c"
 
 [[require]]
 name = "SpectralPositivity"
-# Port of 073f4af at v4.34.1 (branch pin-v4.34.1); local sibling until publication.
-path = "../spectral-positivity"
+git = "https://github.com/or4nge19/spectral-positivity.git"
+rev = "0f5dc60bd168a7a4a1f2e64b053119a30c216d06"
 
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-version = "git#v4.34.1"
+version = "git#v4.36.0"
 
 [[lean_lib]]
 name = "MarkovSemigroups"
